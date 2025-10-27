@@ -1,0 +1,79 @@
+/* Skill Section*/
+.skill_section {
+  width:auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  align-items: center;
+  padding-bottom: 50px;
+  height: 100vh;
+  color: white;
+  margin-top: 200px;
+}
+.hedding_text{
+  width: 100%;
+  text-align: center;
+  padding: 20px;
+}
+
+.language {
+  width: calc(100% - 60%);
+  color: white;
+  padding: 20px;
+  background: #18181b;
+  box-shadow: 0px 5px 10px skyblue;
+  height: fit-content;
+}
+@media(max-width:740px){
+  .language{
+    width: calc(100% - 20px);
+  }
+}
+
+
+
+.html, .css, .react, .python {
+  height: 5px;
+  width: 99%;             
+  margin: 10px auto 0;
+  border-radius: 50px;
+  border: 1px solid green;
+  background: linear-gradient(to right, green 100%, transparent 100%);
+  background-size: 0% 100%;
+  background-repeat: no-repeat;
+}
+
+
+.html.active {
+  animation: fill-html 1s forwards linear;
+}
+
+@keyframes fill-html {
+  0%   { background-size: 0% 100%; }
+  100% { background-size: 99% 100%; }
+}
+
+.css.active {
+  animation: fill-css 1s forwards linear;
+}
+@keyframes fill-css {
+  0%   { background-size: 0% 100%; }
+  100% { background-size: 97% 100%; }
+}
+
+.react.active {
+  animation: fill-react 1s forwards linear;
+}
+@keyframes fill-react {
+  0%   { background-size: 0% 100%; }
+  100% { background-size: 85% 100%; }
+}
+
+.python.active {
+  animation: fill-python 1s forwards linear;
+}
+@keyframes fill-python {
+  0%   { background-size: 0% 100%; }
+  100% { background-size: 88% 100%; }
+}

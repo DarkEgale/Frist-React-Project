@@ -1,0 +1,105 @@
+#about{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: space-around;
+    max-width: 100%;
+    margin-top: 200px;
+    align-items: center;
+}
+.about_image{
+    height: 400px;
+    width: 350px;
+    background: blue;
+    transform: perspective(800px) rotateX(45deg) translateY(100px) scale(0.1);
+    box-shadow: 0px 10px 50px rgba(0,0,0,0.5),
+        inset 0px 10px 10px blue;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    transition: 0.9s ease;
+    opacity: 0;
+    border-radius: 50%;
+
+    
+}
+
+.about_image::before{
+    contain: '';
+    position: absolute;
+    background: blueviolet;
+    box-shadow:0px -4px 50px rgba(210, 13, 228, 0.5),
+              inset 0px -4px 50px blue;
+    filter: blur(15rem);
+    z-index: 1;
+    opacity: 1;
+}
+.about_image img{
+    width: calc(100%);
+    height: calc(100% - 10px);
+    object-fit: cover;
+    border-radius: 50%;
+    box-shadow: 0 0 50px blue;
+    border-bottom: 8px solid white;
+}
+.skill{
+    color: white;
+}
+.active_about{
+    transform: perspective(800px) rotateX(0deg) translateY(0px) scale(1);
+    opacity: 1;
+}
+@media(max-width:740px){
+    #about{
+        flex-direction: column;
+        justify-content: center;
+        margin-top: 0vh;
+    }
+}
+.about_text{
+    max-width: 50%;
+    width: 50%;
+    color: white;
+    display: flex;
+    justify-content: flex-start;
+    flex-direction: column;
+}
+.about_text h1{
+    font-size: 3rem;
+    color: aqua;
+}
+.about_text h2{
+    font-size: 2rem;
+    color: blueviolet;
+}
+.about_text p{
+    font-size: 1.5rem;
+}
+.about_text button{
+    height: 40px;
+    width: 120px;
+    background: aqua;
+    border: none;
+    border-radius: 20px;
+    box-shadow: 0 0 10px aqua;
+    margin-top: 100px;
+    cursor: pointer;
+    color: blue;
+    font-weight: bolder;
+    font-size: 1rem;
+}
+@media(max-width:740px){
+    .about_text{
+        width: 100%;
+        max-width: 100%;
+    }
+    .about_text h1,h2{
+        width: 100%;
+        text-align: center;
+    }
+    .about_text button{
+        width: calc(100% - 100px);
+        margin-left: 50px;
+        margin-top: 100px;
+    }
+}
