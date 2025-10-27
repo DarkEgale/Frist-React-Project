@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Frist-React-Project/static/css/main.12904503.css",
+    "main.js": "/Frist-React-Project/static/js/main.b8e9ea58.js",
+    "static/js/453.117b0875.chunk.js": "/Frist-React-Project/static/js/453.117b0875.chunk.js",
+    "index.html": "/Frist-React-Project/index.html",
+    "main.12904503.css.map": "/Frist-React-Project/static/css/main.12904503.css.map",
+    "main.b8e9ea58.js.map": "/Frist-React-Project/static/js/main.b8e9ea58.js.map",
+    "453.117b0875.chunk.js.map": "/Frist-React-Project/static/js/453.117b0875.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.12904503.css",
+    "static/js/main.b8e9ea58.js"
+  ]
+}
